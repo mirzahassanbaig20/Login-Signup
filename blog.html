@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkLogin(); displayBlogs();">
+  <div class="blog-box">
+    <div class="blog-header">
+      <h2>Create a Blog</h2>
+      <button onclick="logout()">Logout</button>
+    </div>
+    <input type="text" id="writer" placeholder="Writer's Name" />
+    <input type="text" id="title" placeholder="Blog Title" />
+    <textarea id="content" placeholder="Write your blog here..."></textarea>
+    <button onclick="submitBlog()">Submit Blog</button>
+  </div>
+
+  <div id="blogsContainer" class="blog-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
